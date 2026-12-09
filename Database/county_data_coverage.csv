@@ -1,0 +1,59 @@
+CountyName,TotalRegions,ExcludedRegions,ExcludedPct
+Inyo County,3,3,100.0
+Trinity County,11,4,36.36363636363637
+Modoc County,6,2,33.333333333333336
+San Benito County,3,1,33.333333333333336
+Plumas County,15,5,33.333333333333336
+Mendocino County,19,6,31.57894736842105
+Imperial County,10,3,30.0
+Yolo County,9,2,22.22222222222222
+Tehama County,9,2,22.22222222222222
+Kern County,33,6,18.181818181818183
+Mariposa County,6,1,16.666666666666668
+Colusa County,6,1,16.666666666666668
+Humboldt County,21,3,14.285714285714286
+Monterey County,23,3,13.043478260869565
+Amador County,10,1,10.0
+Yuba County,11,1,9.090909090909092
+Fresno County,29,2,6.896551724137931
+Merced County,15,1,6.666666666666667
+Siskiyou County,16,1,6.25
+Shasta County,18,1,5.555555555555555
+San Luis Obispo County,18,1,5.555555555555555
+El Dorado County,20,1,5.0
+Riverside County,41,1,2.4390243902439024
+San Diego County,43,1,2.3255813953488373
+Solano County,7,0,0.0
+Sierra County,6,0,0.0
+San Joaquin County,19,0,0.0
+Stanislaus County,16,0,0.0
+Santa Cruz County,10,0,0.0
+Santa Clara County,17,0,0.0
+Santa Barbara County,15,0,0.0
+Sutter County,9,0,0.0
+Tulare County,24,0,0.0
+San Mateo County,25,0,0.0
+Tuolumne County,12,0,0.0
+Ventura County,17,0,0.0
+Sonoma County,24,0,0.0
+Alameda County,17,0,0.0
+San Francisco County,1,0,0.0
+San Bernardino County,52,0,0.0
+Butte County,13,0,0.0
+Calaveras County,13,0,0.0
+Contra Costa County,29,0,0.0
+Del Norte County,3,0,0.0
+Glenn County,5,0,0.0
+Kings County,7,0,0.0
+Lake County,11,0,0.0
+Lassen County,9,0,0.0
+Los Angeles County,112,0,0.0
+Madera County,9,0,0.0
+Marin County,23,0,0.0
+Mono County,6,0,0.0
+Napa County,7,0,0.0
+Nevada County,5,0,0.0
+Alpine County,3,0,0.0
+Placer County,22,0,0.0
+Sacramento County,21,0,0.0
+Orange County,39,0,0.0
